@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Page 2</title>
+  
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html, body {
+        margin: 0; 
+        padding: 0; 
+        width: 100vw;
+        height: 100%; 
+        overflow-x: hidden;
+        box-sizing: border-box; 
+        font-family: Arial, sans-serif;
+      }
+      .section {
+        width: 100vw; 
+        min-height: 100vh; 
+        position: relative; 
+        z-index: 1;
+        display: flex; 
+        flex-direction: column; 
+        align-items: center; 
+        justify-content: flex-start;
+        font-size: 2rem; 
+        scroll-snap-align: start; 
+        transition: background .3s; 
+        padding: 2rem;
+        overflow-x: hidden;
+      }
+      .s1 { background: hsl(0, 50%, 92%); }
+.s2 { background: hsl(60, 50%, 92%); }
+.s3 { background: hsl(120, 50%, 92%); }
+.s4 { background: hsl(180, 50%, 92%); }
+.s5 { background: hsl(240, 50%, 92%); }
+.s6 { background: hsl(300, 50%, 92%); }
+      .block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 1vw;
+        margin: 1rem 0;
+        overflow: hidden;
+        max-width: 100vw;
+      }
+      .block p {
+        margin: 1vw 0 0 0;
+        font-size: 1.1rem;
+        text-align: center;
+        word-wrap: break-word;
+      }
+      body {
+        scroll-snap-type: y mandatory;
+        overflow-y: scroll;
+        overflow-x: hidden;
+        height: 100vh;
+      }
+    </style>
+    
+</head>
+<body>
+  <section class="section s1">Hero секция<div class="block" style="width:29vw; height:43vh; position:absolute; top:52vh; left:44vw; z-index:680; border-radius:46px; background:rgb(253, 233, 238); box-shadow:0 5px 12px rgba(0,0,0,0.2);"><img src="https://picsum.photos/seed/5607/200/300" alt="random" style="width:100%; height:60%;"><p>Nulla facilisi.</p></div>
+<div class="block" style="width:24vw; height:19vh; position:absolute; top:25vh; left:39vw; z-index:226; border-radius:27px; background:rgb(227, 224, 213); box-shadow:0 7px 15px rgba(0,0,0,0.2);"><img src="https://picsum.photos/seed/7721/200/300" alt="random" style="width:100%; height:60%;"><p>Nulla facilisi.</p></div>
+<div class="block" style="width:17vw; height:26vh; position:absolute; top:6vh; left:77vw; z-index:455; border-radius:0px; background:rgb(220, 206, 229); box-shadow:0 7px 8px rgba(0,0,0,0.2);"><img src="https://picsum.photos/seed/8863/200/300" alt="random" style="width:100%; height:60%;"><p>Morbi nec metus.</p></div></section><section class="section s2">About секция<div class="block" style="width:34vw; height:12vh; position:absolute; top:43vh; left:37vw; z-index:689; border-radius:0px; background:rgb(211, 217, 239); box-shadow:0 6px 14px rgba(0,0,0,0.2);"><p>Lorem ipsum dolor sit amet.</p></div>
+<div class="block" style="width:15vw; height:10vh; position:absolute; top:35vh; left:9vw; z-index:788; border-radius:11px; background:rgb(207, 235, 235); box-shadow:0 7px 12px rgba(0,0,0,0.2);"><img src="https://picsum.photos/seed/8501/200/300" alt="random" style="width:100%; height:60%;"><p>Lorem ipsum dolor sit amet.</p></div>
+<div class="block" style="width:47vw; height:36vh; position:absolute; top:52vh; left:13vw; z-index:951; border-radius:0px; background:rgb(214, 252, 227); box-shadow:0 8px 11px rgba(0,0,0,0.2);"><img src="https://loremflickr.com/320/240/landscape?lock=9127" alt="random" style="width:100%; height:60%;"><p>Consectetur adipiscing elit.</p></div>
+<div class="block" style="width:26vw; height:42vh; position:absolute; top:2vh; left:20vw; z-index:344; border-radius:0px; background:rgb(229, 208, 218); box-shadow:0 5px 10px rgba(0,0,0,0.1);"><p>Porttitor mattis sapien.</p></div>
+<div class="block" style="width:19vw; height:42vh; position:absolute; top:29vh; left:64vw; z-index:304; border-radius:59px; background:rgb(248, 235, 220); box-shadow:0 5px 14px rgba(0,0,0,0.3);"><img src="https://picsum.photos/seed/8089/200/300" alt="random" style="width:100%; height:60%;"><p>Nulla facilisi.</p></div>
+<div class="block" style="width:28vw; height:11vh; position:absolute; top:16vh; left:37vw; z-index:927; border-radius:21px; background:rgb(201, 203, 210); box-shadow:0 3px 9px rgba(0,0,0,0.2);"><img src="https://loremflickr.com/320/240/landscape?lock=5728" alt="random" style="width:100%; height:60%;"><p>Phasellus placerat enim.</p></div></section><section class="section s3">Features секция<div class="block" style="width:31vw; height:12vh; position:absolute; top:70vh; left:42vw; z-index:220; border-radius:22px; background:rgb(206, 200, 255); box-shadow:0 8px 9px rgba(0,0,0,0.3);"><p>Maecenas non leo.</p></div>
+<div class="block" style="width:28vw; height:15vh; position:absolute; top:35vh; left:16vw; z-index:707; border-radius:0px; background:rgb(200, 239, 227); box-shadow:0 8px 14px rgba(0,0,0,0.1);"><img src="https://loremflickr.com/320/240/landscape?lock=5706" alt="random" style="width:100%; height:60%;"><p>Nulla facilisi.</p></div>
+<div class="block" style="width:13vw; height:27vh; position:absolute; top:68vh; left:3vw; z-index:178; border-radius:11px; background:rgb(251, 226, 242); box-shadow:0 8px 8px rgba(0,0,0,0.2);"><p>Maecenas non leo.</p></div>
+<div class="block" style="width:37vw; height:17vh; position:absolute; top:53vh; left:7vw; z-index:518; border-radius:1px; background:rgb(241, 206, 209); box-shadow:0 2px 16px rgba(0,0,0,0.1);"><p>Maecenas non leo.</p></div>
+<div class="block" style="width:20vw; height:17vh; position:absolute; top:15vh; left:28vw; z-index:796; border-radius:0px; background:rgb(249, 245, 220); box-shadow:0 6px 11px rgba(0,0,0,0.3);"><p>Phasellus placerat enim.</p></div>
+<div class="block" style="width:19vw; height:18vh; position:absolute; top:43vh; left:78vw; z-index:799; border-radius:0px; background:rgb(205, 200, 231); box-shadow:0 7px 16px rgba(0,0,0,0.2);"><img src="https://loremflickr.com/320/240/landscape?lock=4268" alt="random" style="width:100%; height:60%;"><p>Consectetur adipiscing elit.</p></div>
+<div class="block" style="width:30vw; height:36vh; position:absolute; top:11vh; left:55vw; z-index:547; border-radius:0px; background:rgb(249, 241, 231); box-shadow:0 8px 9px rgba(0,0,0,0.3);"><p>Consectetur adipiscing elit.</p></div>
+<div class="block" style="width:10vw; height:11vh; position:absolute; top:58vh; left:87vw; z-index:974; border-radius:3px; background:rgb(204, 219, 228); box-shadow:0 8px 9px rgba(0,0,0,0.2);"><p>Consectetur adipiscing elit.</p></div></section><section class="section s4">Contact секция<div class="block" style="width:18vw; height:39vh; position:absolute; top:15vh; left:54vw; z-index:75; border-radius:0px; background:rgb(239, 231, 245); box-shadow:0 2px 16px rgba(0,0,0,0.1);"><p>Vestibulum vitae.</p></div>
+<div class="block" style="width:38vw; height:12vh; position:absolute; top:43vh; left:15vw; z-index:752; border-radius:13px; background:rgb(246, 211, 213); box-shadow:0 3px 15px rgba(0,0,0,0.3);"><img src="https://picsum.photos/seed/7489/200/300" alt="random" style="width:100%; height:60%;"><p>Vestibulum vitae.</p></div>
+<div class="block" style="width:27vw; height:36vh; position:absolute; top:58vh; left:43vw; z-index:615; border-radius:0px; background:rgb(204, 247, 215); box-shadow:0 2px 14px rgba(0,0,0,0.1);"><p>Vestibulum vitae.</p></div>
+<div class="block" style="width:19vw; height:36vh; position:absolute; top:53vh; left:22vw; z-index:224; border-radius:37px; background:rgb(217, 252, 221); box-shadow:0 6px 11px rgba(0,0,0,0.1);"><img src="https://loremflickr.com/320/240/landscape?lock=8084" alt="random" style="width:100%; height:60%;"><p>Vestibulum vitae.</p></div>
+<div class="block" style="width:19vw; height:10vh; position:absolute; top:11vh; left:60vw; z-index:626; border-radius:0px; background:rgb(249, 244, 238); box-shadow:0 8px 13px rgba(0,0,0,0.3);"><p>Morbi nec metus.</p></div></section><section class="section s5">Footer секция<div class="block" style="width:16vw; height:45vh; position:absolute; top:0vh; left:41vw; z-index:745; border-radius:45px; background:rgb(224, 211, 216); box-shadow:0 6px 16px rgba(0,0,0,0.3);"><p>Nulla facilisi.</p></div>
+<div class="block" style="width:26vw; height:31vh; position:absolute; top:9vh; left:15vw; z-index:410; border-radius:0px; background:rgb(242, 252, 210); box-shadow:0 8px 11px rgba(0,0,0,0.2);"><img src="https://loremflickr.com/320/240/landscape?lock=8918" alt="random" style="width:100%; height:60%;"><p>Vestibulum vitae.</p></div>
+<div class="block" style="width:30vw; height:49vh; position:absolute; top:48vh; left:34vw; z-index:414; border-radius:101px; background:rgb(225, 209, 233); box-shadow:0 7px 11px rgba(0,0,0,0.1);"><img src="https://picsum.photos/seed/1615/200/300" alt="random" style="width:100%; height:60%;"><p>Maecenas non leo.</p></div>
+<div class="block" style="width:11vw; height:36vh; position:absolute; top:52vh; left:71vw; z-index:417; border-radius:47px; background:rgb(200, 206, 204); box-shadow:0 3px 11px rgba(0,0,0,0.1);"><img src="https://loremflickr.com/320/240/landscape?lock=6980" alt="random" style="width:100%; height:60%;"><p>Morbi nec metus.</p></div>
+<div class="block" style="width:31vw; height:12vh; position:absolute; top:38vh; left:16vw; z-index:250; border-radius:14px; background:rgb(230, 201, 236); box-shadow:0 5px 9px rgba(0,0,0,0.1);"><p>Nulla facilisi.</p></div>
+<div class="block" style="width:14vw; height:13vh; position:absolute; top:47vh; left:22vw; z-index:608; border-radius:8px; background:rgb(242, 243, 240); box-shadow:0 3px 9px rgba(0,0,0,0.3);"><p>Maecenas non leo.</p></div>
+<div class="block" style="width:18vw; height:21vh; position:absolute; top:3vh; left:3vw; z-index:294; border-radius:35px; background:rgb(255, 200, 240); box-shadow:0 3px 15px rgba(0,0,0,0.2);"><p>Consectetur adipiscing elit.</p></div>
+<div class="block" style="width:15vw; height:34vh; position:absolute; top:55vh; left:11vw; z-index:21; border-radius:0px; background:rgb(240, 251, 213); box-shadow:0 6px 15px rgba(0,0,0,0.3);"><img src="https://picsum.photos/seed/8437/200/300" alt="random" style="width:100%; height:60%;"><p>Phasellus placerat enim.</p></div>
+<div class="block" style="width:35vw; height:12vh; position:absolute; top:17vh; left:49vw; z-index:845; border-radius:12px; background:rgb(241, 243, 224); box-shadow:0 4px 13px rgba(0,0,0,0.3);"><img src="https://picsum.photos/seed/6855/200/300" alt="random" style="width:100%; height:60%;"><p>Morbi nec metus.</p></div></section><section class="section s6">Section 6 секция<div class="block" style="width:46vw; height:42vh; position:absolute; top:9vh; left:22vw; z-index:282; border-radius:0px; background:rgb(245, 252, 219); box-shadow:0 6px 15px rgba(0,0,0,0.1);"><img src="https://picsum.photos/seed/139/200/300" alt="random" style="width:100%; height:60%;"><p>Morbi nec metus.</p></div>
+<div class="block" style="width:16vw; height:44vh; position:absolute; top:52vh; left:56vw; z-index:249; border-radius:33px; background:rgb(223, 232, 214); box-shadow:0 3px 15px rgba(0,0,0,0.3);"><p>Lorem ipsum dolor sit amet.</p></div>
+<div class="block" style="width:32vw; height:20vh; position:absolute; top:37vh; left:4vw; z-index:626; border-radius:0px; background:rgb(233, 237, 236); box-shadow:0 3px 12px rgba(0,0,0,0.3);"><p>Nulla facilisi.</p></div>
+<div class="block" style="width:25vw; height:17vh; position:absolute; top:56vh; left:8vw; z-index:233; border-radius:3px; background:rgb(229, 221, 206); box-shadow:0 8px 13px rgba(0,0,0,0.1);"><p>Consectetur adipiscing elit.</p></div>
+<div class="block" style="width:15vw; height:20vh; position:absolute; top:21vh; left:4vw; z-index:389; border-radius:0px; background:rgb(228, 214, 231); box-shadow:0 3px 12px rgba(0,0,0,0.2);"><img src="https://loremflickr.com/320/240/landscape?lock=2579" alt="random" style="width:100%; height:60%;"><p>Nulla facilisi.</p></div></section>
+</body>
+</html>
